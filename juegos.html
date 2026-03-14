@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Juegos Pokémon</title>
+<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="favicon.ico">
+
+<script>
+
+function buscarJuego(){
+
+let juego=document.getElementById("buscar").value.toLowerCase();
+
+if(juego==="rojo"){location.href="#rojo";}
+else if(juego==="oro"){location.href="#oro";}
+else if(juego==="rubi"){location.href="#rubi";}
+else if(juego==="diamante"){location.href="#diamante";}
+else if(juego==="espada"){location.href="#espada";}
+else{alert("Juego no encontrado");}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Juegos Pokémon</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="regiones.html">Regiones</a></li>
+<li><a href="campeones.html">Campeones</a></li>
+<li><a href="pokemon.html">Pokémon</a></li>
+</ul>
+</nav>
+
+<section>
+
+<h2 style="text-align:center;">Buscar juego</h2>
+
+<div class="buscador">
+
+<input type="text" id="buscar" placeholder="Ej: Diamante">
+<button onclick="buscarJuego()">Buscar</button>
+
+</div>
+
+<h2 style="text-align:center;">Lista de juegos</h2>
+
+<div class="grid">
+
+<div class="juego card" id="rojo">
+<h3>Pokémon Rojo y Azul</h3>
+<img src="pokemonrojo.webp">
+<div class="juego-info">
+<span>1996</span>
+<span>Gen 1</span>
+<span>Kanto</span>
+</div>
+</div>
+
+<div class="juego card" id="oro">
+<h3>Pokémon Oro y Plata</h3>
+<img src="pokemonplata.webp">
+<div class="juego-info">
+<span>1999</span>
+<span>Gen 2</span>
+<span>Johto</span>
+</div>
+</div>
+
+<div class="juego card" id="rubi">
+<h3>Pokémon Rubí y Zafiro</h3>
+<img src="rubi.webp">
+<div class="juego-info">
+<span>2002</span>
+<span>Gen 3</span>
+<span>Hoenn</span>
+</div>
+</div>
+
+<div class="juego card" id="diamante">
+<h3>Pokémon Diamante y Perla</h3>
+<img src="diamante.webp">
+<div class="juego-info">
+<span>2006</span>
+<span>Gen 4</span>
+<span>Sinnoh</span>
+</div>
+</div>
+
+<div class="juego card" id="espada">
+<h3>Pokémon Espada y Escudo</h3>
+<img src="espada2.jpg">
+<div class="juego-info">
+<span>2019</span>
+<span>Gen 8</span>
+<span>Galar</span>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>Proyecto Pokémon</p>
+</footer>
+
+</body>
+</html>

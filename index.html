@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Universo Pokémon</title>
+<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+<header>
+<h1>
+<img src="masterball.png" alt="Pokeball" style="width:35px; vertical-align:middle; margin-right:10px;">
+Universo Pokémon
+</h1>
+<p>Todo sobre Pokémon</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+
+<li>
+<a href="#">Contenido</a>
+<ul>
+<li><a href="juegos.html">Juegos</a></li>
+<li><a href="regiones.html">Regiones</a></li>
+<li><a href="campeones.html">Campeones</a></li>
+<li><a href="pokemon.html">Pokémon</a></li>
+</ul>
+</li>
+
+<li><a href="https://www.pokemon.com/es/" target="_blank">Web Oficial</a></li>
+</ul>
+</nav>
+
+<section>
+
+<article>
+<h2>Bienvenido al mundo Pokémon</h2>
+<p>Pokémon es una de las franquicias más populares del mundo. En esta web encontrarás información sobre juegos, regiones, campeones y Pokémon famosos.</p>
+
+<div class="listas">
+
+<div class="lista">
+<h4>Top 5 Pokémon más populares</h4>
+<ol>
+<li>Pikachu</li>
+<li>Charizard</li>
+<li>Mewtwo</li>
+<li>Lucario</li>
+<li>Greninja</li>
+</ol>
+</div>
+
+<div class="lista">
+<h4>Tipos de Pokémon más conocidos</h4>
+<ul>
+<li>Fuego</li>
+<li>Agua</li>
+<li>Planta</li>
+<li>Eléctrico</li>
+<li>Dragón</li>
+</ul>
+</div>
+
+</div>
+
+<h3>Pokémon y sus tipos</h3>
+<table>
+<tr>
+<th>Pokémon</th>
+<th>Tipo</th>
+<th>Región</th>
+</tr>
+
+<tr>
+<td>Pikachu</td>
+<td>Eléctrico</td>
+<td>Kanto</td>
+</tr>
+
+<tr>
+<td>Charizard</td>
+<td>Fuego / Volador</td>
+<td>Kanto</td>
+</tr>
+
+<tr>
+<td>Greninja</td>
+<td>Agua / Siniestro</td>
+<td>Kalos</td>
+</tr>
+
+</table>
+
+</article>
+
+</section>
+
+<aside onclick="cambiarDato()">
+
+<h3>Dato curioso</h3>
+<p id="dato">El primer juego de Pokémon salió en 1996 para Game Boy.</p>
+
+</aside>
+
+<footer>
+<p>Ismael Cotán Rayas - 2026</p>
+</footer>
+
+<script>
+function cambiarDato(){
+
+let datos=[
+"El primer juego de Pokémon salió en 1996 para Game Boy.",
+"Pikachu fue creado por Atsuko Nishida.",
+"Arceus es considerado el Pokémon creador del universo.",
+"El Pokémon más pesado es Cosmoem.",
+"Charizard no es tipo dragón en su forma original."
+];
+
+let numero=Math.floor(Math.random()*datos.length);
+
+document.getElementById("dato").innerText=datos[numero];
+}
+</script>
+
+</body>
+</html>
